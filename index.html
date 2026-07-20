@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio de Ghita EL KADIRI — Ingénieure Cloud Computing & Virtualization, DevOps & DevSecOps. Azure, AWS, Terraform, Kubernetes, CI/CD."
+    />
+    <meta name="author" content="Ghita EL KADIRI" />
+    <meta name="theme-color" content="#0F2C3A" />
+    <meta property="og:title" content="Ghita EL KADIRI — Cloud & DevOps" />
+    <meta
+      property="og:description"
+      content="Ingénieure Cloud & DevOps, 4× certifiée. Infrastructures Azure, IaC, CI/CD et orchestration Kubernetes."
+    />
+    <meta property="og:type" content="website" />
+    <title>Ghita EL KADIRI — Cloud & DevOps Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      document.documentElement.classList.remove("no-js");
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <div class="shell header__inner">
+        <a class="brand" href="#top" aria-label="Ghita EL KADIRI — accueil">
+          <span class="brand__mark" aria-hidden="true">GE</span>
+          <span class="brand__name">Ghita EL KADIRI</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-principale"
+          aria-label="Ouvrir le menu"
+        >
+          <span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-principale" aria-label="Navigation principale">
+          <ul class="nav__list">
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#experience">Expérience</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a class="nav__cta" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-brand">
+        <div class="hero__atmosphere" aria-hidden="true">
+          <div class="hero__mesh"></div>
+          <div class="hero__orb hero__orb--a"></div>
+          <div class="hero__orb hero__orb--b"></div>
+          <svg class="hero__topology" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0E7C7B" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#0F2C3A" stop-opacity="0.15" />
+              </linearGradient>
+            </defs>
+            <g fill="none" stroke="url(#lineGrad)" stroke-width="1.2">
+              <path d="M80 620 C220 520, 280 380, 420 340 S680 280, 820 220" />
+              <path d="M160 700 C300 600, 360 460, 520 400 S780 320, 980 260" />
+              <path d="M40 480 C200 440, 340 500, 480 460 S760 360, 1100 300" />
+            </g>
+            <g fill="#0E7C7B">
+              <circle cx="420" cy="340" r="5" opacity="0.7" />
+              <circle cx="820" cy="220" r="4" opacity="0.55" />
+              <circle cx="520" cy="400" r="4.5" opacity="0.6" />
+              <circle cx="980" cy="260" r="5" opacity="0.5" />
+              <circle cx="480" cy="460" r="3.5" opacity="0.45" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="shell hero__content">
+          <p class="hero__meta reveal">
+            <span>Rabat, Maroc</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>Mobile internationale · Open to work</span>
+          </p>
+          <h1 id="hero-brand" class="hero__brand reveal" style="--d: 0.08s">
+            Ghita EL KADIRI
+          </h1>
+          <p class="hero__role reveal" style="--d: 0.16s">
+            Ingénieure Cloud Computing &amp; Virtualization · DevOps · DevSecOps
+          </p>
+          <p class="hero__lead reveal" style="--d: 0.24s">
+            4× certifiée (Azure, AWS, Red Hat, DevOps). J’automatise des
+            infrastructures Azure sécurisées, des pipelines CI/CD et des
+            déploiements orchestrés avec Terraform, Ansible, Docker et Kubernetes.
+          </p>
+          <div class="hero__actions reveal" style="--d: 0.32s">
+            <a class="btn btn--primary" href="#contact">Me contacter</a>
+            <a class="btn btn--ghost" href="#projets">Voir les projets</a>
+            <a
+              class="btn btn--text"
+              href="assets/CV_Ghita_EL_KADIRI_2026.pdf"
+              download
+              >Télécharger le CV</a
+            >
+          </div>
+          <ul class="hero__certs reveal" style="--d: 0.4s" aria-label="Certifications clés">
+            <li>AZ-104</li>
+            <li>AZ-900</li>
+            <li>AWS Practitioner</li>
+            <li>Red Hat DO180</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PROFIL -->
+      <section class="section" id="profil" aria-labelledby="profil-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">01 — Profil</p>
+            <h2 id="profil-title">Automatisation, sécurité et fiabilité Cloud</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p>
+                Ingénieure Cloud Computing &amp; Virtualization et DevOps, formée à
+                l’Université Internationale de Rabat (ESIN — CTI | ABET | EUR-ACE).
+                Je conçois et industrialise des infrastructures Azure reproductibles,
+                sécurisées et observables — de l’IaC au monitoring en production.
+              </p>
+              <p>
+                Expérience récente chez <strong>AXA Global Business Services</strong> :
+                déploiement end-to-end Dynatrace SaaS, architecture Azure multi-VM,
+                pipelines CI/CD YAML et sauvegarde automatisée des configurations.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>Localisation</dt>
+                  <dd>Rabat, Maroc · Mobile</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Cloud · DevOps · DevSecOps · Platform</dd>
+                </div>
+                <div>
+                  <dt>Langues</dt>
+                  <dd>Arabe · Français (DALF C1) · Anglais (avancé)</dd>
+                </div>
+              </dl>
+            </div>
+            <aside class="about-panel reveal" style="--d: 0.12s" aria-label="Points forts">
+              <ul class="pillars">
+                <li>
+                  <span class="pillars__num">01</span>
+                  <div>
+                    <strong>Infrastructure as Code</strong>
+                    <p>Terraform, Ansible — environnements Azure reproductibles.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="pillars__num">02</span>
+                  <div>
+                    <strong>CI/CD &amp; livraison continue</strong>
+                    <p>Azure DevOps, pipelines YAML, builds et déploiements industrialisés.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="pillars__num">03</span>
+                  <div>
+                    <strong>Observabilité &amp; sécurité</strong>
+                    <p>Dynatrace, Prometheus, Grafana, NSG, IAM/RBAC, secrets.</p>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section section--alt" id="experience" aria-labelledby="exp-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">02 — Expérience</p>
+            <h2 id="exp-title">Parcours professionnel</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <div class="timeline__meta">
+                <time datetime="2025-02">Fév. 2025 — Août 2025</time>
+                <span>Rabat, Maroc</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Ingénieure Cloud DevOps</h3>
+                <p class="timeline__org">AXA Global Business Services (AXA GBS)</p>
+                <ul>
+                  <li>
+                    Automatisé le déploiement end-to-end d’une infrastructure de
+                    supervision Dynatrace SaaS sur Microsoft Azure avec Terraform (IaC),
+                    Ansible, Azure DevOps, Monaco et 4 pipelines CI/CD YAML.
+                  </li>
+                  <li>
+                    Déployé une architecture Cloud sécurisée sur Azure avec Terraform :
+                    4 VM Ubuntu, VNet, subnet, IP publiques, Azure Load Balancer, NSG,
+                    DNS privé, Azure WebJobs et IAM (RBAC).
+                  </li>
+                  <li>
+                    Industrialisé le provisionnement et la supervision via CI/CD :
+                    ActiveGate sur 2 machines dédiées, OneAgent sur 3 hôtes cibles,
+                    validation du statut monitored dans Dynatrace.
+                  </li>
+                  <li>
+                    Développé une sauvegarde automatisée des configurations Dynatrace
+                    avec Monaco, Bash, Azure WebJob et Azure Blob Storage.
+                  </li>
+                  <li>
+                    Sécurisé l’environnement avec NSG, SSH, tokens API, variables
+                    secrètes Azure DevOps et IAM par RBAC.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Technologies">
+                  <li>Microsoft Azure</li>
+                  <li>Terraform</li>
+                  <li>Ansible</li>
+                  <li>Azure DevOps</li>
+                  <li>Dynatrace</li>
+                  <li>Monaco</li>
+                  <li>CI/CD</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline__item reveal">
+              <div class="timeline__meta">
+                <time datetime="2024-06">Juin 2024 — Août 2024</time>
+                <span>Rabat, Maroc</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Systèmes et virtualisation</h3>
+                <p class="timeline__org">ONEE — Branche Eau</p>
+                <ul>
+                  <li>
+                    Analysé les plateformes d’infrastructure standard, convergée et
+                    hyperconvergée, et leur évolution vers des environnements Cloud
+                    virtualisés et hautement disponibles.
+                  </li>
+                  <li>
+                    Comparé les architectures Dell EMC et VMware ESXi selon performance,
+                    évolutivité, gestion des ressources et besoins métiers.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Technologies">
+                  <li>VMware ESXi</li>
+                  <li>Dell EMC</li>
+                  <li>Virtualisation</li>
+                  <li>Cloud</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline__item reveal">
+              <div class="timeline__meta">
+                <time datetime="2023-06">Juin 2023 — Juil. 2023</time>
+                <span>Rabat, Maroc</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Développeuse Full Stack</h3>
+                <p class="timeline__org">Assurances Lyazidi</p>
+                <ul>
+                  <li>
+                    Réalisé une analyse de l’e-réputation de l’entreprise et intégré
+                    des données CSV dans une base de données.
+                  </li>
+                  <li>
+                    Vérifié et validé l’affichage des données sur le site web pour
+                    garantir leur bonne intégration.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Technologies">
+                  <li>MySQL</li>
+                  <li>MariaDB</li>
+                  <li>PHP</li>
+                  <li>Java</li>
+                  <li>Power BI</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PROJETS -->
+      <section class="section" id="projets" aria-labelledby="projets-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">03 — Projets</p>
+            <h2 id="projets-title">Réalisations Cloud &amp; DevOps</h2>
+            <p class="section__lead">
+              Du provisionnement IaC à l’observabilité en production — parcours
+              complets sur Azure, Kubernetes et CI/CD.
+            </p>
+          </div>
+
+          <div class="projects">
+            <article class="project project--featured reveal">
+              <div class="project__index" aria-hidden="true">01</div>
+              <div class="project__content">
+                <h3>Déploiement end-to-end d’une application full-stack</h3>
+                <p>
+                  Parcours complet développement → production sur Azure : provisionnement
+                  Terraform (AKS, ACR), conteneurisation Docker, pipelines Azure DevOps
+                  avec SonarCloud, déploiement Kubernetes et monitoring Prometheus /
+                  Grafana.
+                </p>
+                <ul class="tags">
+                  <li>Microsoft Azure</li>
+                  <li>Terraform</li>
+                  <li>Docker</li>
+                  <li>AKS</li>
+                  <li>ACR</li>
+                  <li>Azure DevOps</li>
+                  <li>SonarCloud</li>
+                  <li>Prometheus</li>
+                  <li>Grafana</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project reveal" style="--d: 0.08s">
+              <div class="project__index" aria-hidden="true">02</div>
+              <div class="project__content">
+                <h3>Plateforme Cloud-Native de gestion et distribution vidéo</h3>
+                <p>
+                  Architecture cloud-native pour gérer et distribuer du contenu vidéo :
+                  IaC Terraform/Ansible, CI/CD sécurisé Azure DevOps, orchestration
+                  Kubernetes (AKS/ACR), stockage Blob et tests de charge Locust.
+                </p>
+                <ul class="tags">
+                  <li>AKS</li>
+                  <li>Terraform</li>
+                  <li>Ansible</li>
+                  <li>Azure Blob</li>
+                  <li>Python</li>
+                  <li>Locust</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project reveal" style="--d: 0.12s">
+              <div class="project__index" aria-hidden="true">03</div>
+              <div class="project__content">
+                <h3>Connectivité hybride Azure &amp; monitoring</h3>
+                <p>
+                  Pattern réseau multi-site avec VPN Gateway, BGP, NSG et journalisation
+                  centralisée via Log Analytics Workspace pour une connectivité hybride
+                  maîtrisée.
+                </p>
+                <ul class="tags">
+                  <li>VPN Gateway</li>
+                  <li>BGP</li>
+                  <li>Log Analytics</li>
+                  <li>NSG</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project reveal" style="--d: 0.16s">
+              <div class="project__index" aria-hidden="true">04</div>
+              <div class="project__content">
+                <h3>Optimisation des services Cloud</h3>
+                <p>
+                  Images Docker, orchestration multi-conteneurs et répartition de charge
+                  pour une infrastructure scalable et résiliente.
+                </p>
+                <ul class="tags">
+                  <li>Docker</li>
+                  <li>Load Balancers</li>
+                  <li>CI/CD</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project reveal" style="--d: 0.2s">
+              <div class="project__index" aria-hidden="true">05</div>
+              <div class="project__content">
+                <h3>Livraison continue avec Azure DevOps</h3>
+                <p>
+                  Conception de pipelines CI/CD, automatisation des builds et
+                  industrialisation du déploiement continu sur Microsoft Azure.
+                </p>
+                <ul class="tags">
+                  <li>Azure DevOps</li>
+                  <li>Microsoft Azure</li>
+                  <li>CI/CD</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPETENCES -->
+      <section class="section section--alt" id="competences" aria-labelledby="skills-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">04 — Compétences</p>
+            <h2 id="skills-title">Stack technique</h2>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-block reveal">
+              <h3>Cloud &amp; Virtualisation</h3>
+              <ul class="tags tags--dense">
+                <li>Microsoft Azure</li>
+                <li>AWS</li>
+                <li>OpenStack</li>
+                <li>VMware ESXi</li>
+              </ul>
+            </div>
+            <div class="skill-block reveal" style="--d: 0.06s">
+              <h3>DevOps, IaC &amp; CI/CD</h3>
+              <ul class="tags tags--dense">
+                <li>Terraform</li>
+                <li>Ansible</li>
+                <li>Azure DevOps</li>
+                <li>GitLab CI/CD</li>
+                <li>Git</li>
+                <li>GitHub</li>
+              </ul>
+            </div>
+            <div class="skill-block reveal" style="--d: 0.1s">
+              <h3>Conteneurisation &amp; Orchestration</h3>
+              <ul class="tags tags--dense">
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>AKS</li>
+                <li>ACR</li>
+                <li>OpenShift</li>
+              </ul>
+            </div>
+            <div class="skill-block reveal" style="--d: 0.14s">
+              <h3>Monitoring &amp; Observabilité</h3>
+              <ul class="tags tags--dense">
+                <li>Dynatrace (Monaco)</li>
+                <li>Prometheus</li>
+                <li>Grafana</li>
+                <li>ELK Stack</li>
+                <li>Apache JMeter</li>
+                <li>Power BI</li>
+              </ul>
+            </div>
+            <div class="skill-block reveal" style="--d: 0.18s">
+              <h3>Réseaux &amp; Sécurité Cloud</h3>
+              <ul class="tags tags--dense">
+                <li>NSG</li>
+                <li>IAM / RBAC</li>
+                <li>SSH</li>
+                <li>Load Balancer</li>
+                <li>VPN Gateway</li>
+                <li>DNS privé</li>
+                <li>Wireshark</li>
+              </ul>
+            </div>
+            <div class="skill-block reveal" style="--d: 0.22s">
+              <h3>Données, systèmes &amp; langages</h3>
+              <ul class="tags tags--dense">
+                <li>SQL Server</li>
+                <li>MySQL</li>
+                <li>MariaDB</li>
+                <li>MongoDB</li>
+                <li>Ubuntu / Linux</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>C</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section class="section" id="certifications" aria-labelledby="certs-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">05 — Certifications</p>
+            <h2 id="certs-title">Preuves de compétences</h2>
+          </div>
+
+          <ul class="certs">
+            <li class="cert reveal">
+              <a
+                href="https://learn.microsoft.com/api/credentials/share/fr-fr/ghitaelkadiri/209023173AEE1589?sharingId=EF1145D400DC1A48"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="cert__issuer">Microsoft</span>
+                <strong>Azure Administrator Associate (AZ-104)</strong>
+                <span class="cert__year">2026</span>
+              </a>
+            </li>
+            <li class="cert reveal" style="--d: 0.06s">
+              <a
+                href="https://learn.microsoft.com/api/credentials/share/fr-fr/GhitaELKADIRI-9326/D302E269587626A1?sharingId=F2FB9AA541911E00"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="cert__issuer">Microsoft</span>
+                <strong>Azure Fundamentals (AZ-900)</strong>
+                <span class="cert__year">2024</span>
+              </a>
+            </li>
+            <li class="cert reveal" style="--d: 0.1s">
+              <a
+                href="https://skillsoft.digitalbadges-eu.skillsoft.com/203b08b0-0dc3-4f80-91a3-48599a95bf89"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="cert__issuer">Amazon Web Services</span>
+                <strong>AWS Cloud Practitioner — Automatisation et services gérés</strong>
+                <span class="cert__year">2025</span>
+              </a>
+            </li>
+            <li class="cert reveal" style="--d: 0.14s">
+              <div class="cert__static">
+                <span class="cert__issuer">Red Hat</span>
+                <strong>OpenShift Administration I — DO180</strong>
+                <span class="cert__year">2025</span>
+              </div>
+            </li>
+            <li class="cert reveal" style="--d: 0.18s">
+              <a
+                href="https://coursera.org/account/accomplishments/records/KUN5270U3MN0"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="cert__issuer">Coursera</span>
+                <strong>Continuous Delivery and Managing Builds with Azure DevOps</strong>
+                <span class="cert__year">2025</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FORMATION -->
+      <section class="section section--alt" id="formation" aria-labelledby="edu-title">
+        <div class="shell">
+          <div class="section__head reveal">
+            <p class="eyebrow">06 — Formation</p>
+            <h2 id="edu-title">Parcours académique</h2>
+          </div>
+          <div class="edu-grid">
+            <article class="edu reveal">
+              <time datetime="2022-09">Sept. 2022 — Juil. 2025</time>
+              <h3>Cloud Computing &amp; Virtualization Engineer</h3>
+              <p>Université Internationale de Rabat — ESIN</p>
+              <p class="edu__meta">CTI · ABET · EUR-ACE · Rabat, Maroc</p>
+            </article>
+            <article class="edu reveal" style="--d: 0.1s">
+              <time datetime="2019-09">Sept. 2019 — Juin 2022</time>
+              <h3>Classes Préparatoires Intégrées</h3>
+              <p>INSA Euro-Méditerranée de Fès</p>
+              <p class="edu__meta">Fès, Maroc</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="shell contact__inner">
+          <div class="section__head reveal">
+            <p class="eyebrow">07 — Contact</p>
+            <h2 id="contact-title">Construisons la suite</h2>
+            <p class="section__lead">
+              Ouverte aux opportunités Cloud, DevOps et Platform Engineering.
+              Écrivons-nous pour échanger sur un besoin, un projet ou une opportunité.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <ul class="contact-links reveal">
+              <li>
+                <a href="mailto:ekghita@gmail.com">
+                  <span class="contact-links__label">Email</span>
+                  <span>ekghita@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+212637309266">
+                  <span class="contact-links__label">Téléphone</span>
+                  <span>+212 6 37 30 92 66</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/ghita-el-kadiri/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-links__label">LinkedIn</span>
+                  <span>linkedin.com/in/ghita-el-kadiri</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://cvghitaelkadiri2026.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-links__label">CV Web</span>
+                  <span>cvghitaelkadiri2026.netlify.app</span>
+                </a>
+              </li>
+            </ul>
+
+            <form class="contact-form reveal" style="--d: 0.1s" id="contact-form" novalidate>
+              <div class="field">
+                <label for="name">Nom</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Envoyer le message</button>
+              <p class="form-note" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer__inner">
+        <p>
+          <strong>Ghita EL KADIRI</strong> — Ingénieure Cloud &amp; DevOps
+        </p>
+        <p class="footer__copy">
+          © <span id="year"></span> · Rabat, Maroc · Ouverte aux opportunités
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
